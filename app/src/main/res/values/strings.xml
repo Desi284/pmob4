@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">DataWargaApp</string>
+
+    <string name="title_data_warga">Data Kewarganegaraan Indonesia:</string>
+    <string name="hint_nama_lengkap">Nama Lengkap</string>
+    <string name="hint_nik">NIK</string>
+    <string name="hint_kabupaten">Kabupaten</string>
+    <string name="hint_kecamatan">Kecamatan</string>
+    <string name="hint_desa">Desa</string>
+    <string name="hint_rt">RT</string>
+    <string name="hint_rw">RW</string>
+    <string name="label_jenis_kelamin">Jenis Kelamin:</string>
+    <string name="option_laki_laki">Laki-Laki</string>
+    <string name="option_perempuan">Perempuan</string>
+    <string name="label_status_pernikahan">Status Pernikahan:</string>
+    <string name="button_simpan_data">Simpan Data</string>
+    <string name="button_reset_data">Reset Data</string>
+    <string name="title_daftar_warga">Daftar Warga Negara:</string>
+    <string name="placeholder_daftar_warga">Belum ada data warga yang tersimpan.</string>
+
+    <string name="toast_data_disimpan">Data berhasil disimpan!</string>
+    <string name="toast_data_dihapus">Semua data berhasil dihapus!</string>
+    <string name="toast_form_kosong">Semua data harus diisi!</string>
+
+    <string-array name="status_pernikahan_options">
+        <item>Belum Menikah</item>
+        <item>Menikah</item>
+        <item>Cerai</item>
+    </string-array>
+</resources>

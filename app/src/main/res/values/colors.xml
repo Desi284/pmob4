@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="app_background">#F5F3F7</color> <color name="button_green_dark">#004D40</color> <color name="button_red_dark">#B71C1C</color> <color name="input_line_grey">#BDBDBD</color> <color name="text_primary">#212121</color> <color name="text_hint">#757575</color> </resources>
